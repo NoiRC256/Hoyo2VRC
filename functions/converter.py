@@ -599,34 +599,34 @@ class converter:
         if settings.get('generate_shape_keys', False):
             shape_key_config = {
                 "target_objects": {
-                    "Face": ["Mouth_00_A", "Mouth_00_O", "Mouth_00_Delta02"],
+                    "Face": ["Mouth_01_A", "Mouth_01_O", "Mouth_01_Delta02"],
               },
                 "fallback_keys": [
                     {
-                        "missing_key": "Mouth_00_A",
-                        "fallback_key": "Mouth_01_A",
+                        "missing_key": "Mouth_01_A",
+                        "fallback_key": "Mouth_00_A",
                         "fallback_value": 0.5
                     },
                     {
-                        "missing_key": "Mouth_00_O",
-                        "fallback_key": "Mouth_01_O",
+                        "missing_key": "Mouth_01_O",
+                        "fallback_key": "Mouth_00_O",
                         "fallback_value": 0.5
                     },
                     {
-                        "missing_key": "Mouth_00_Delta02",
-                        "fallback_key": "Mouth_01_Delta02",
+                        "missing_key": "Mouth_01_Delta02",
+                        "fallback_key": "Mouth_00_Delta02",
                         "fallback_value": 0.5
                     }
                 ],
                 "generated_keys": {
                     "A": [
-                        {"object": "Face", "source_key": "Mouth_00_A", "value": 1.0}
+                        {"object": "Face", "source_key": "Mouth_01_A", "value": 1.0}
                     ],
                     "O": [
-                        {"object": "Face", "source_key": "Mouth_00_O", "value": 1},
+                        {"object": "Face", "source_key": "Mouth_01_O", "value": 1},
                     ],
                     "CH": [
-                        {"object": "Face", "source_key": "Mouth_00_Delta02", "value": 1.0}
+                        {"object": "Face", "source_key": "Mouth_01_Delta02", "value": 1.0}
                     ],
                     "vrc.v_aa": [
                         {"object": "Face", "source_key": "A", "value": 0.9998}
@@ -701,22 +701,22 @@ class converter:
         if settings.get('generate_shape_keys_mmd', False):
             shape_key_configMMD = {
                 "target_objects": {
-                    "Face": ["Mouth_00_A", "Mouth_00_O", "Mouth_00_Delta02"],
+                    "Face": ["Mouth_01_A", "Mouth_01_O", "Mouth_01_Delta02"],
                 },
                 "fallback_keys": [
                     {
-                        "missing_key": "Mouth_00_A",
-                        "fallback_key": "Mouth_01_A",
+                        "missing_key": "Mouth_01_A",
+                        "fallback_key": "Mouth_00_A",
                         "fallback_value": 0.5
                     },
                     {
-                        "missing_key": "Mouth_00_O",
-                        "fallback_key": "Mouth_01_O",
+                        "missing_key": "Mouth_01_O",
+                        "fallback_key": "Mouth_00_O",
                         "fallback_value": 0.5
                     },
                     {
-                        "missing_key": "Mouth_00_Delta02",
-                        "fallback_key": "Mouth_01_Delta02",
+                        "missing_key": "Mouth_01_Delta02",
+                        "fallback_key": "Mouth_00_Delta02",
                         "fallback_value": 0.5
                     }
                 ],
@@ -771,32 +771,32 @@ class converter:
                         {"object": "Face", "source_key": " ", "value": 1.0},
                     ],
                     "あ": [
-                        {"object": "Face", "source_key": "Mouth_00_A", "value": 1.0}
+                        {"object": "Face", "source_key": "Mouth_01_A", "value": 1.0}
                     ],
                     "い": [
-                        {"object": "Face", "source_key": "Mouth_00_I", "value": 0.5},
+                        {"object": "Face", "source_key": "Mouth_01_I", "value": 0.5},
                     ],
                     "う": [
-                        {"object": "Face", "source_key": "Mouth_00_U", "value": 1.0},
+                        {"object": "Face", "source_key": "Mouth_01_U", "value": 1.0},
                     ],
                     "え": [
-                        {"object": "Face", "source_key": "Mouth_00_E", "value": 0.5},
+                        {"object": "Face", "source_key": "Mouth_01_E", "value": 0.5},
                     ],
                     "お": [
-                        {"object": "Face", "source_key": "Mouth_00_O", "value": 1},
+                        {"object": "Face", "source_key": "Mouth_01_O", "value": 1},
                     ],
                     "▲": [
-                        {"object": "Face", "source_key": "Mouth_00_Narrow", "value": 1.0},
-                        {"object": "Face", "source_key": "Mouth_00_O", "value": 0.5},
+                        {"object": "Face", "source_key": "Mouth_01_Narrow", "value": 1.0},
+                        {"object": "Face", "source_key": "Mouth_01_O", "value": 0.5},
                     ],
                     "∧": [
-                        {"object": "Face", "source_key": "Mouth_00_Narrow", "value": 1.0},
+                        {"object": "Face", "source_key": "Mouth_01_Narrow", "value": 1.0},
                     ],
                     "ω": [
                         {"object": "Face", "source_key": "Mouth_01_Angry01", "value": -1.0},
                     ],
                     "にやり": [
-                        {"object": "Face", "source_key": "Mouth_00_Smile01", "value": 1.0},
+                        {"object": "Face", "source_key": "Mouth_01_Smile01", "value": 1.0},
                     ],
                     "はんっ！": [
                         {"object": "Face", "source_key": " ", "value": 1.0},
